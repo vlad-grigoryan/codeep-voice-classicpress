@@ -7,9 +7,9 @@
 // Порядок правил важен и не случаен. Почта раньше ссылок, валюта раньше
 // чисел, диапазоны раньше чисел — иначе более общее правило съест частное.
 
-import { intToWords, yearToWords, ordinalToWords, numberToWords } from "./words.js?ver=0.6.3";
-import { normalizeRu } from "./normalize-ru.js?ver=0.6.3";
-import { normalizeDe } from "./normalize-de.js?ver=0.6.3";
+import { intToWords, yearToWords, ordinalToWords, numberToWords } from "./words.js?ver=0.6.4";
+import { normalizeRu } from "./normalize-ru.js?ver=0.6.4";
+import { normalizeDe } from "./normalize-de.js?ver=0.6.4";
 
 const CURRENCY = {
   "$": ["dollar", "dollars"],

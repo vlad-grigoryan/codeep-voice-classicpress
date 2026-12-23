@@ -4,7 +4,7 @@ Tags: text-to-speech, read-aloud, speech-synthesis, ai-voice, narration
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.6.3
+Stable tag: 0.6.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -232,6 +232,11 @@ downloaded from Hugging Face on first use, as described above.
 
 == Changelog ==
 
+= 0.6.4 =
+* The classic editor has a Codeep Voice box next to the post, so you can voice
+  a post, listen to it and stop the work without leaving the editor. Before,
+  this was only in the block editor, which ClassicPress does not have.
+
 = 0.6.3 =
 * On WordPress 6.0 to 6.2 the voicing screen stayed on "Loading…" and the
   player did not appear on posts. Both now work on these versions too.
@@ -368,6 +373,9 @@ downloaded from Hugging Face on first use, as described above.
 * First release.
 
 == Upgrade Notice ==
+
+= 0.6.4 =
+Adds a Codeep Voice box to the classic editor: voice a post without leaving it.
 
 = 0.6.3 =
 Fixes the voicing screen and the player on WordPress 6.0 to 6.2.

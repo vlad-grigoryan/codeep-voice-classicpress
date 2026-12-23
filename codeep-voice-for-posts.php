@@ -3,7 +3,7 @@
  * Plugin Name:       Codeep Voice: Text to Speech MP3 for Posts
  * Plugin URI:        https://sdsoftware.io/codeep-voice-for-posts/
  * Description:       Text to speech for posts with a human-sounding voice, saved as a real MP3. Runs in your browser: no API key, no per-character fees.
- * Version:           0.6.3
+ * Version:           0.6.4
  * Author:            SD Software LLC
  * Author URI:        https://sdsoftware.io
  * Requires at least: 6.0
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('CODEEP_VOICE_VERSION', '0.6.3');
+define('CODEEP_VOICE_VERSION', '0.6.4');
 define('CODEEP_VOICE_FILE', __FILE__);
 define('CODEEP_VOICE_DIR', plugin_dir_path(__FILE__));
 define('CODEEP_VOICE_URL', plugin_dir_url(__FILE__));

@@ -11,7 +11,7 @@
 // Порядок правил важен и не случаен: даты раньше годов, годы раньше
 // порядковых, деньги и единицы раньше голых чисел.
 
-import { cardinal, decimal, digits, ordinal, pluralForm, prefix } from "./words-ru.js?ver=0.6.3";
+import { cardinal, decimal, digits, ordinal, pluralForm, prefix } from "./words-ru.js?ver=0.6.4";
 
 const L = "\\p{L}";
 const NOT_AFTER = `(?<![${L}\\d])`;      // слева не буква и не цифра

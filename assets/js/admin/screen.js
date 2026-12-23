@@ -3,12 +3,12 @@
 // Устройство экрана — doc/design.md: сначала машина, потом голос, потом
 // смета для конкретной статьи, и только после неё кнопка.
 
-import { Engine } from "../engine/engine.js?ver=0.6.3";
-import { describe } from "../engine/device.js?ver=0.6.3";
-import { humanTime as rawHumanTime, exactTime as rawExactTime } from "../engine/estimate.js?ver=0.6.3";
-import { fileName } from "../engine/mp3.js?ver=0.6.3";
-import { makeSeekable } from "../engine/seekable.js?ver=0.6.3";
-import { skippedSummary, kindName } from "./skipped.js?ver=0.6.3";
+import { Engine } from "../engine/engine.js?ver=0.6.4";
+import { describe } from "../engine/device.js?ver=0.6.4";
+import { humanTime as rawHumanTime, exactTime as rawExactTime } from "../engine/estimate.js?ver=0.6.4";
+import { fileName } from "../engine/mp3.js?ver=0.6.4";
+import { makeSeekable } from "../engine/seekable.js?ver=0.6.4";
+import { skippedSummary, kindName } from "./skipped.js?ver=0.6.4";
 
 const WPV = window.WPV || {};
 const MB = 1048576;

@@ -1,8 +1,8 @@
 // Синтез в Worker. В главном потоке его держать нельзя: на WASM вкладка
 // перестаёт отвечать целиком — проверено, стенд dtypes.html именно так и висел.
 
-import { encodeMp3 } from "./mp3.js?ver=0.6.3";
-import { installAll } from "./polyfills.js?ver=0.6.3";
+import { encodeMp3 } from "./mp3.js?ver=0.6.4";
+import { installAll } from "./polyfills.js?ver=0.6.4";
 
 // До импорта библиотеки: она пользуется этим уже при загрузке
 const patched = installAll();

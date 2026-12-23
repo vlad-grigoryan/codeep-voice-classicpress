@@ -19,9 +19,9 @@
 // Из третьего следует, что здесь нет ни сторожа зависания, ни отката
 // с WebGPU на WASM, ни разговора про dtype. Нечему зависать.
 
-import { encodeMp3 } from "./mp3.js?ver=0.6.3";
-import { idsFor, phonemesOf } from "./phonemes.js?ver=0.6.3";
-import { installAll } from "./polyfills.js?ver=0.6.3";
+import { encodeMp3 } from "./mp3.js?ver=0.6.4";
+import { idsFor, phonemesOf } from "./phonemes.js?ver=0.6.4";
+import { installAll } from "./polyfills.js?ver=0.6.4";
 
 const patched = installAll();
 
