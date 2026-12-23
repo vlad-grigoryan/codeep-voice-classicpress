@@ -7,10 +7,12 @@
 // Порядок правил важен и не случаен. Почта раньше ссылок, валюта раньше
 // чисел, диапазоны раньше чисел — иначе более общее правило съест частное.
 
-import { intToWords, yearToWords, ordinalToWords, numberToWords } from "./words.js?ver=0.7.0";
-import { normalizeRu } from "./normalize-ru.js?ver=0.7.0";
-import { normalizeDe } from "./normalize-de.js?ver=0.7.0";
-import { normalizeRomance, ROMANCE } from "./normalize-romance.js?ver=0.7.0";
+import { intToWords, yearToWords, ordinalToWords, numberToWords } from "./words.js?ver=0.8.0";
+import { normalizeRu } from "./normalize-ru.js?ver=0.8.0";
+import { normalizeDe } from "./normalize-de.js?ver=0.8.0";
+import { normalizeRomance, ROMANCE } from "./normalize-romance.js?ver=0.8.0";
+import { normalizeNl } from "./normalize-nl.js?ver=0.8.0";
+import { normalizePl } from "./normalize-pl.js?ver=0.8.0";
 
 const CURRENCY = {
   "$": ["dollar", "dollars"],
@@ -78,6 +80,8 @@ export function normalize(text, opts = {}) {
   if (lang === "en") return normalizeEn(s);
   if (lang === "ru") return normalizeRu(s);
   if (lang === "de") return normalizeDe(s);
+  if (lang === "nl") return normalizeNl(s);
+  if (lang === "pl") return normalizePl(s);
   if (ROMANCE.has(lang)) return normalizeRomance(s, lang);
   return clean(s);
 }

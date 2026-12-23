@@ -15,9 +15,9 @@
 // Замер 25.11.2026, Chrome, M4: видеокарта — 9 секунд речи за 0,6 с,
 // процессор в один поток — 13,5 секунды за 9,5.
 
-import { encodeMp3 } from "./mp3.js?ver=0.7.0";
-import { installAll } from "./polyfills.js?ver=0.7.0";
-import { prepareText, idsFor, latentShape, noise } from "./supertonic.js?ver=0.7.0";
+import { encodeMp3 } from "./mp3.js?ver=0.8.0";
+import { installAll } from "./polyfills.js?ver=0.8.0";
+import { prepareText, idsFor, latentShape, noise } from "./supertonic.js?ver=0.8.0";
 
 const patched = installAll();
 

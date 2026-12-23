@@ -28,6 +28,8 @@ const TABLE_NOTICE = {
   fr: "Voici un tableau.",
   it: "Segue una tabella.",
   pt: "A seguir, uma tabela.",
+  nl: "Hier volgt een tabel.",
+  pl: "Poniżej znajduje się tabela.",
 };
 
 export function tableNotice(lang) {

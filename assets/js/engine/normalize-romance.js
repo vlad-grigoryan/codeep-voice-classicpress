@@ -8,7 +8,7 @@
 // Род существительного угадываем по окончанию, и только там, где он слышен:
 // «doscientas páginas», «vinte e uma pessoas». Не узнали — мужской.
 
-import { cardinal, decimal, digits, ordinal, roman } from "./words-romance.js?ver=0.7.0";
+import { cardinal, decimal, digits, ordinal, roman } from "./words-romance.js?ver=0.8.0";
 
 const L = "\\p{L}";
 const START = `(?<![${L}\\d.,])`;

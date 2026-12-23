@@ -1,19 +1,19 @@
 // Движок озвучки: единственная точка входа для экранов плагина.
 // Всё тяжёлое — в Worker, здесь только управление и события.
 
-import { detect, MODEL_BYTES } from "./device.js?ver=0.7.0";
-import { chunkBlocks, totalChars, TARGET_CHARS } from "./chunk.js?ver=0.7.0";
+import { detect, MODEL_BYTES } from "./device.js?ver=0.8.0";
+import { chunkBlocks, totalChars, TARGET_CHARS } from "./chunk.js?ver=0.8.0";
 import { PROBES, PROBES_SLOW, calibrate, estimateSeconds, charsPerSecond, humanTime, needsWarning, measureEncodeShare, ENCODE_SHARE,
-         level, withGpuSeconds } from "./estimate.js?ver=0.7.0";
-import { hashBlocks } from "./hash.js?ver=0.7.0";
-import { extract } from "./extract.js?ver=0.7.0";
-import { normalizeBlocks } from "./normalize.js?ver=0.7.0";
-import { langOf, tableNotice } from "./lang.js?ver=0.7.0";
-import { DEFAULT_BITRATE, bitrateFor, estimateBytes, fileName } from "./mp3.js?ver=0.7.0";
-import { publishAudio } from "./media.js?ver=0.7.0";
-import { buildTiming } from "./timing.js?ver=0.7.0";
-import * as store from "./store.js?ver=0.7.0";
-import { storageInfo, keep, dropOldModels, adoptMoved, isDownloadError } from "./storage.js?ver=0.7.0";
+         level, withGpuSeconds } from "./estimate.js?ver=0.8.0";
+import { hashBlocks } from "./hash.js?ver=0.8.0";
+import { extract } from "./extract.js?ver=0.8.0";
+import { normalizeBlocks } from "./normalize.js?ver=0.8.0";
+import { langOf, tableNotice } from "./lang.js?ver=0.8.0";
+import { DEFAULT_BITRATE, bitrateFor, estimateBytes, fileName } from "./mp3.js?ver=0.8.0";
+import { publishAudio } from "./media.js?ver=0.8.0";
+import { buildTiming } from "./timing.js?ver=0.8.0";
+import * as store from "./store.js?ver=0.8.0";
+import { storageInfo, keep, dropOldModels, adoptMoved, isDownloadError } from "./storage.js?ver=0.8.0";
 
 // Наша точная копия onnx-community/Kokoro-82M-v1.0-ONNX: чужой репозиторий
 // могут переложить или удалить, и озвучка встала бы у всех разом.

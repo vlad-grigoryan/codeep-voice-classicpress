@@ -71,6 +71,10 @@ class Codeep_Voice_Settings {
             'supertonic-it-M1' => __('Italian, male (Supertonic 3)', 'codeep-voice-for-posts'),
             'supertonic-pt-F1' => __('Portuguese, female (Supertonic 3)', 'codeep-voice-for-posts'),
             'supertonic-pt-M1' => __('Portuguese, male (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-nl-F1' => __('Dutch, female (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-nl-M1' => __('Dutch, male (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-pl-F1' => __('Polish, female (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-pl-M1' => __('Polish, male (Supertonic 3)', 'codeep-voice-for-posts'),
         ];
 
         /**
@@ -144,6 +148,8 @@ class Codeep_Voice_Settings {
         'fr' => 'supertonic-fr-M1',   // женский сбивается на числах от 80 до 99
         'it' => 'supertonic-it-F1',
         'pt' => 'supertonic-pt-F1',
+        'nl' => 'supertonic-nl-F1',
+        'pl' => 'supertonic-pl-F1',
     ];
 
     /**
@@ -353,7 +359,7 @@ class Codeep_Voice_Settings {
         echo wp_kses(
             sprintf(
                 /* translators: %s: link to the license text */
-                __('The German, Spanish, French, Italian and Portuguese voices are Supertonic 3 by Supertone. By using them you agree to their <a href="%s" target="_blank" rel="noopener">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you.', 'codeep-voice-for-posts'),
+                __('The voices marked Supertonic 3 are made by Supertone. By using them you agree to their <a href="%s" target="_blank" rel="noopener">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you.', 'codeep-voice-for-posts'),
                 esc_url(self::SUPERTONIC_LICENSE)
             ),
             ['a' => ['href' => [], 'target' => [], 'rel' => []]]

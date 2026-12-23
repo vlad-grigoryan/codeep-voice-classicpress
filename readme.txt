@@ -4,17 +4,17 @@ Tags: text-to-speech, read-aloud, speech-synthesis, ai-voice, narration
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.7.0
+Stable tag: 0.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free text to speech (TTS): read posts aloud as a real MP3. Voices in 6 languages run in your browser. No API key, no per-character fees.
+Free text to speech (TTS): read posts aloud as a real MP3. Voices in 8 languages run in your browser. No API key, no per-character fees.
 
 == Description ==
 
 Codeep Voice is free text to speech (TTS) for WordPress. It reads your posts
-aloud in English, German, Spanish, French, Italian or Portuguese and saves the
-narration as a real MP3 in your Media Library. A small "Listen to this article"
+aloud in English, German, Spanish, French, Italian, Portuguese, Dutch or Polish
+and saves the narration as a real MP3 in your Media Library. A small "Listen to this article"
 player appears on the post, where readers can play the audio or download it.
 The voice runs locally in your browser, inside wp-admin, so there is no
 text-to-speech account, no API key and no per-character fee.
@@ -54,7 +54,7 @@ https://sdsoftware.io/codeep-voice-for-posts/
 * A real **MP3 file** in your media library, attached to the post
 * **Nine English voices**: Heart, Bella, Nicole and Sarah; Michael and Adam, American; Emma and George, British; and Kristin, American, fast on a computer with no graphics card
 * **Two German voices**, female and male (Supertonic 3). Dates, prices, times, ordinals, units and abbreviations such as z. B. and bzw. are read as words
-* **Two voices each for Spanish, French, Italian and Portuguese**, female and male (Supertonic 3). Dates, prices, times, ordinals and units are read as words
+* **Two voices each for Spanish, French, Italian, Portuguese, Dutch and Polish**, female and male (Supertonic 3). Dates, prices, times, ordinals and units are read as words
 * A **player** on the post, under 16 KB, which takes its colours from your theme
 * A **download button** in that player, so a reader can keep the file
 * Your readers download the MP3 and nothing else: no model, no engine, no waiting
@@ -176,7 +176,7 @@ Code, tables, images, embedded videos and form fields are skipped on purpose: re
 
 = Which languages are supported? =
 
-English, German, Spanish, French, Italian and Portuguese. Nine of the voices read English, and each of the other languages has a female and a male voice. On a new site set to one of those languages, its voice is already selected. Portuguese numbers follow Brazilian usage. The plugin interface itself follows your site language.
+English, German, Spanish, French, Italian, Portuguese, Dutch and Polish. Nine of the voices read English, and each of the other languages has a female and a male voice. On a new site set to one of those languages, its voice is already selected. Portuguese numbers follow Brazilian usage. The plugin interface itself follows your site language.
 
 = Why does the player say "AI-generated voice"? =
 
@@ -192,7 +192,7 @@ This plugin downloads a text-to-speech model the first time you use it. Nothing 
 
 * **Hugging Face** (`huggingface.co`) hosts the Kokoro-82M model files, licensed Apache-2.0. Downloaded once, when you press **Prepare the voice**, and then cached in your browser. Your post text is never uploaded. Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
 * **Hugging Face** (`huggingface.co`) also hosts the Piper voice files, about 60 MB, used by the voice named "fast on any computer". The same one-way download applies: it happens once, when you press **Prepare the voice** with that voice selected, and the file is then cached in your browser. Kristin was trained on LibriVox recordings in the public domain. Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
-* **Hugging Face** (`huggingface.co`) also hosts Supertonic 3 by Supertone, about 380 MB, in the archive its authors keep, used by the German, Spanish, French, Italian and Portuguese voices. The same one-way download applies. Your post text is never uploaded. The model is licensed OpenRAIL-M, which has rules on use that apply to you, including no medical advice, no impersonating people, and telling listeners that the audio is machine generated: https://huggingface.co/supertone-oss-archive/supertonic-3/blob/main/LICENSE Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
+* **Hugging Face** (`huggingface.co`) also hosts Supertonic 3 by Supertone, about 380 MB, in the archive its authors keep, used by all voices in languages other than English. The same one-way download applies. Your post text is never uploaded. The model is licensed OpenRAIL-M, which has rules on use that apply to you, including no medical advice, no impersonating people, and telling listeners that the audio is machine generated: https://huggingface.co/supertone-oss-archive/supertonic-3/blob/main/LICENSE Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
 
 No account, API key or registration is required for any of this, and no data about you or your visitors is sent anywhere.
 
@@ -232,6 +232,16 @@ downloaded from Hugging Face on first use, as described above.
 5. Plugin settings for the voice, player placement, and other options.
 
 == Changelog ==
+
+= 0.8.0 =
+* New voices in Dutch and Polish, a female and a male one for each, on the same
+  Supertonic 3 model as the German, Spanish, French, Italian and Portuguese
+  voices. If you already downloaded it, there is almost nothing more to
+  download.
+* Dates, prices, times, ordinals, units and common abbreviations in Dutch and
+  Polish are read as words.
+* On a new site set to Dutch or Polish its voice is already selected. Sites
+  that already use the plugin keep the voice they have.
 
 = 0.7.0 =
 * New voices in Spanish, French, Italian and Portuguese, a female and a male
@@ -386,6 +396,10 @@ downloaded from Hugging Face on first use, as described above.
 * First release.
 
 == Upgrade Notice ==
+
+= 0.8.0 =
+Adds Dutch and Polish voices. Your chosen voice and your audio files stay as
+they are.
 
 = 0.7.0 =
 Adds Spanish, French, Italian and Portuguese voices. Your chosen voice and your

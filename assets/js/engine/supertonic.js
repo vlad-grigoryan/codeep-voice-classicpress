@@ -31,6 +31,10 @@ export function prepareText(text, lang) {
   // как есть 0 из 6, через «é» 6 из 6. Здесь, а не в нормализации: голосам
   // Piper это написание ни к чему. Буквы здесь уже разложены по NFKD.
   if (lang === "fr") s = s.replace(/(?<!\p{L})(vingt) et (une?|unie\u0300me)(?!\p{L})/giu, "$1-e\u0301-$2");
+  // То же с голландским: «zesentwintig» слышно как «twintig», 2026 — как 2020,
+  // а «honderdachtennegentig» рассыпается. Замер Whisper, оба голоса: 2026
+  // как есть верно 2 из 8, через дефисы 16 из 20 (иногда слышно 2006).
+  if (lang === "nl") s = s.replace(/honderd(?=\p{Ll}*tig)/gu, "honderd ").replace(/zesen(?=\p{Ll}*tig)/giu, "zes-en-");
   const tag = LANGS.has(lang) ? lang : "na";
   return `<${tag}>${s}</${tag}>`;
 }
