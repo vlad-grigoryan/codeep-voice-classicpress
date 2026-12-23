@@ -24,6 +24,10 @@ const TABLE_NOTICE = {
   en: "A table follows.",
   ru: "Далее таблица.",
   de: "Es folgt eine Tabelle.",
+  es: "A continuación, una tabla.",
+  fr: "Voici un tableau.",
+  it: "Segue una tabella.",
+  pt: "A seguir, uma tabela.",
 };
 
 export function tableNotice(lang) {

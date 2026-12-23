@@ -4,27 +4,27 @@ Tags: text-to-speech, read-aloud, speech-synthesis, ai-voice, narration
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.6.4
+Stable tag: 0.7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free text to speech (TTS): read posts aloud as a real MP3. English and German voices run in your browser. No API key, no per-character fees.
+Free text to speech (TTS): read posts aloud as a real MP3. Voices in 6 languages run in your browser. No API key, no per-character fees.
 
 == Description ==
 
-Codeep Voice is free text to speech (TTS) for WordPress. It reads your English
-or German posts aloud and saves the narration as a real MP3 in your Media
-Library. A small "Listen to this article" player appears on the post, where
-readers can play the audio or download it. The voice runs locally in your
-browser, inside wp-admin, so there is no text-to-speech account, no API key
-and no per-character fee.
+Codeep Voice is free text to speech (TTS) for WordPress. It reads your posts
+aloud in English, German, Spanish, French, Italian or Portuguese and saves the
+narration as a real MP3 in your Media Library. A small "Listen to this article"
+player appears on the post, where readers can play the audio or download it.
+The voice runs locally in your browser, inside wp-admin, so there is no
+text-to-speech account, no API key and no per-character fee.
 
 Choose a post, prepare a voice, and create its audio from the WordPress admin.
 Your post text stays in your browser during speech generation. Voice files are
 downloaded once, on first use: about 311 MB for the default English voice,
 about 60 MB for Kristin, the quickest voice on a computer without a graphics
-card, and about 380 MB for the German voices. For a first try, pick Kristin and
-a short post. Audio generation is recommended on a desktop or laptop; visitors
+card, and about 380 MB for the other languages, once for all of them. For a
+first try in English, pick Kristin and a short post. Audio generation is recommended on a desktop or laptop; visitors
 can listen on mobile too.
 
 = Try it without installing WordPress =
@@ -54,6 +54,7 @@ https://sdsoftware.io/codeep-voice-for-posts/
 * A real **MP3 file** in your media library, attached to the post
 * **Nine English voices**: Heart, Bella, Nicole and Sarah; Michael and Adam, American; Emma and George, British; and Kristin, American, fast on a computer with no graphics card
 * **Two German voices**, female and male (Supertonic 3). Dates, prices, times, ordinals, units and abbreviations such as z. B. and bzw. are read as words
+* **Two voices each for Spanish, French, Italian and Portuguese**, female and male (Supertonic 3). Dates, prices, times, ordinals and units are read as words
 * A **player** on the post, under 16 KB, which takes its colours from your theme
 * A **download button** in that player, so a reader can keep the file
 * Your readers download the MP3 and nothing else: no model, no engine, no waiting
@@ -98,7 +99,7 @@ The MP3 lands in your Media Library and the player appears on the post automatic
 
 = Is it free? Do I need an API key? =
 
-It is free, and there is no API key, account or per-character fee. The voices are open models (Kokoro-82M and Piper for English, Supertonic 3 for German) that run in your own browser, so there is no speech service to pay. Your computer does the work, once per post.
+It is free, and there is no API key, account or per-character fee. The voices are open models (Kokoro-82M and Piper for English, Supertonic 3 for the other languages) that run in your own browser, so there is no speech service to pay. Your computer does the work, once per post.
 
 = How is this different from a read aloud button? =
 
@@ -175,11 +176,11 @@ Code, tables, images, embedded videos and form fields are skipped on purpose: re
 
 = Which languages are supported? =
 
-English and German. Nine of the voices read English and two read German. On a new site set to German, a German voice is already selected. The plugin interface itself follows your site language.
+English, German, Spanish, French, Italian and Portuguese. Nine of the voices read English, and each of the other languages has a female and a male voice. On a new site set to one of those languages, its voice is already selected. Portuguese numbers follow Brazilian usage. The plugin interface itself follows your site language.
 
 = Why does the player say "AI-generated voice"? =
 
-The German voices are Supertonic 3, and their license asks you to tell listeners that the audio is machine generated. The player does that for you, on posts recorded with those voices only.
+The voices for languages other than English are Supertonic 3, and their license asks you to tell listeners that the audio is machine generated. The player does that for you, on posts recorded with those voices only.
 
 = Does it work on a phone? =
 
@@ -191,7 +192,7 @@ This plugin downloads a text-to-speech model the first time you use it. Nothing 
 
 * **Hugging Face** (`huggingface.co`) hosts the Kokoro-82M model files, licensed Apache-2.0. Downloaded once, when you press **Prepare the voice**, and then cached in your browser. Your post text is never uploaded. Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
 * **Hugging Face** (`huggingface.co`) also hosts the Piper voice files, about 60 MB, used by the voice named "fast on any computer". The same one-way download applies: it happens once, when you press **Prepare the voice** with that voice selected, and the file is then cached in your browser. Kristin was trained on LibriVox recordings in the public domain. Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
-* **Hugging Face** (`huggingface.co`) also hosts Supertonic 3 by Supertone, about 380 MB, used by the German voices. The same one-way download applies. Your post text is never uploaded. The model is licensed OpenRAIL-M, which has rules on use that apply to you, including no medical advice, no impersonating people, and telling listeners that the audio is machine generated: https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
+* **Hugging Face** (`huggingface.co`) also hosts Supertonic 3 by Supertone, about 380 MB, in the archive its authors keep, used by the German, Spanish, French, Italian and Portuguese voices. The same one-way download applies. Your post text is never uploaded. The model is licensed OpenRAIL-M, which has rules on use that apply to you, including no medical advice, no impersonating people, and telling listeners that the audio is machine generated: https://huggingface.co/supertone-oss-archive/supertonic-3/blob/main/LICENSE Terms: https://huggingface.co/terms-of-service Privacy: https://huggingface.co/privacy
 
 No account, API key or registration is required for any of this, and no data about you or your visitors is sent anywhere.
 
@@ -231,6 +232,18 @@ downloaded from Hugging Face on first use, as described above.
 5. Plugin settings for the voice, player placement, and other options.
 
 == Changelog ==
+
+= 0.7.0 =
+* New voices in Spanish, French, Italian and Portuguese, a female and a male
+  one for each, on the same Supertonic 3 model as the German voices. If you
+  already downloaded it for German, there is almost nothing more to download.
+* Dates, prices, times, ordinals, units and common abbreviations in these
+  languages are read as words.
+* On a new site set to one of these languages its voice is already selected.
+  Sites that already use the plugin keep the voice they have.
+* The German voices now download from the archive where the authors of
+  Supertonic moved the model. The files are the same, and a voice you already
+  downloaded is not downloaded again.
 
 = 0.6.4 =
 * The classic editor has a Codeep Voice box next to the post, so you can voice
@@ -373,6 +386,10 @@ downloaded from Hugging Face on first use, as described above.
 * First release.
 
 == Upgrade Notice ==
+
+= 0.7.0 =
+Adds Spanish, French, Italian and Portuguese voices. Your chosen voice and your
+audio files stay as they are.
 
 = 0.6.4 =
 Adds a Codeep Voice box to the classic editor: voice a post without leaving it.

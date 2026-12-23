@@ -1,6 +1,6 @@
 # Codeep Voice: Text to Speech MP3 for Posts
 
-Codeep Voice is free text to speech for ClassicPress. It reads your English or German posts aloud, saves the narration as a real MP3 in your Media Library and puts a small "Listen to this article" player on the post.
+Codeep Voice is free text to speech for ClassicPress. It reads your posts aloud in English, German, Spanish, French, Italian or Portuguese, saves the narration as a real MP3 in your Media Library and puts a small "Listen to this article" player on the post.
 
 The voice runs in your own browser, inside the admin. There is no account, no API key and no per-character fee, and your post text is not uploaded to any speech service.
 
@@ -8,7 +8,7 @@ The voice runs in your own browser, inside the admin. There is no account, no AP
 
 - A real **MP3 file** in your Media Library, attached to the post
 - **Nine English voices**: Heart, Bella, Nicole, Sarah, Michael, Adam and Kristin (American), Emma and George (British)
-- **Two German voices**, female and male. Dates, prices, times, units and abbreviations are read as words
+- **Two voices each for German, Spanish, French, Italian and Portuguese**, female and male. Dates, prices, times, units and abbreviations are read as words. Portuguese numbers follow Brazilian usage
 - A **player** on the post, under 16 KB, which takes its font and colours from your theme
 - A **download button** in that player, so a reader can keep the file
 - A **Codeep Voice box in the classic editor**: voice a post, listen to it and stop the work without leaving the editor
@@ -23,7 +23,7 @@ Your visitors download the MP3 and the player, nothing else. You can also put th
 4. Press **Voice it** next to a post. The first time, the voice downloads and your computer is measured for about a minute.
 5. Visit the post: the player is already there.
 
-For a first try, choose **Kristin** in **Codeep Voice → Settings** and a short post. Kristin is the smallest download and the quickest voice on a computer without a graphics card.
+For a first try in English, choose **Kristin** in **Codeep Voice → Settings** and a short post. Kristin is the smallest download and the quickest voice on a computer without a graphics card.
 
 Requires ClassicPress 2.0 and PHP 7.4 or later.
 
@@ -33,7 +33,7 @@ Requires ClassicPress 2.0 and PHP 7.4 or later.
 | --- | --- |
 | Kristin | about 60 MB |
 | The other English voices | about 311 MB |
-| German voices | about 380 MB for both |
+| All other languages | about 380 MB, once for all of them |
 
 The audio is made on your computer, so the speed depends on it and on the length of the post. Graphics acceleration helps a lot with the larger English voices. The plugin's own screen shows an estimate for each post before you start, and you do it only once per post.
 
@@ -87,7 +87,7 @@ The plugin downloads voice files from Hugging Face (`huggingface.co`) once, when
 
 - **Kokoro-82M**, Apache-2.0: the English voices except Kristin
 - **Piper**: Kristin, trained on public domain LibriVox recordings
-- **Supertonic 3** by Supertone, OpenRAIL-M: the German voices. This license has [rules on use](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) that apply to you, so read it before publishing with them
+- **Supertonic 3** by Supertone, OpenRAIL-M: the German, Spanish, French, Italian and Portuguese voices, downloaded from the archive its authors keep. This license has [rules on use](https://huggingface.co/supertone-oss-archive/supertonic-3/blob/main/LICENSE) that apply to you, so read it before publishing with them
 
 ## License
 

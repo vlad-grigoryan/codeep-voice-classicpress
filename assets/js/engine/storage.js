@@ -69,7 +69,7 @@ const VOICE_CACHE = "codeep-voice-voices";
 const KOKORO_VOICES = "kokoro-voices";
 
 /**
- * Модели переехали в наш репозиторий на Hugging Face. Файлы те же, это
+ * Модели переехали на другой адрес на Hugging Face. Файлы те же, это
  * точная копия, но браузер хранит файл под адресом, и без переноса каждый,
  * кто уже скачал голос, качал бы его заново: Kokoro до 325 МБ, голос Piper
  * около 60. Переносим записи под новый адрес и убираем старые. Работа
@@ -83,6 +83,10 @@ const MOVED = [
   // качаются из rhasspy/piper-voices намеренно. Без «resolve/main» их запись
   // каждый раз уезжала бы на чужой адрес, и голос качался бы заново.
   [VOICE_CACHE, "/rhasspy/piper-voices/resolve/main/", "/vlad-grig/piper-voices/resolve/main/"],
+  // Supertonic: авторы закончили разработку и перенесли модель в свой архив.
+  // Файлы те же, адрес должен совпадать с SUPERTONIC_PINNED в PHP.
+  [VOICE_CACHE, "/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/",
+                "/supertone-oss-archive/supertonic-3/resolve/aafc6e32416a594460b32413efc49d7fe4ce6d46/"],
 ];
 
 /** @returns {Promise<number>} сколько записей перенесено */

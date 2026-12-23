@@ -27,6 +27,10 @@ export function prepareText(text, lang) {
   if (!/[\p{L}\p{N}]/u.test(s)) return "";
   // Без знака в конце модель не знает, что фраза кончилась, и тянет её
   if (!/[.!?;:,'")\]}…»]$/.test(s)) s += ".";
+  // «vingt et un» оба голоса читают «venk et un». Замер Whisper, шесть фраз:
+  // как есть 0 из 6, через «é» 6 из 6. Здесь, а не в нормализации: голосам
+  // Piper это написание ни к чему. Буквы здесь уже разложены по NFKD.
+  if (lang === "fr") s = s.replace(/(?<!\p{L})(vingt) et (une?|unie\u0300me)(?!\p{L})/giu, "$1-e\u0301-$2");
   const tag = LANGS.has(lang) ? lang : "na";
   return `<${tag}>${s}</${tag}>`;
 }

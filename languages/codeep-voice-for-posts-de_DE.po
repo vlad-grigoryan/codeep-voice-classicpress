@@ -566,6 +566,38 @@ msgstr "Deutsch, weiblich (Supertonic 3)"
 msgid "German, male (Supertonic 3)"
 msgstr "Deutsch, männlich (Supertonic 3)"
 
+#: includes/class-codeep-voice-settings.php:66
+msgid "Spanish, female (Supertonic 3)"
+msgstr "Spanisch, weiblich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "Spanish, male (Supertonic 3)"
+msgstr "Spanisch, männlich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "French, female (Supertonic 3)"
+msgstr "Französisch, weiblich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "French, male (Supertonic 3)"
+msgstr "Französisch, männlich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "Italian, female (Supertonic 3)"
+msgstr "Italienisch, weiblich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "Italian, male (Supertonic 3)"
+msgstr "Italienisch, männlich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "Portuguese, female (Supertonic 3)"
+msgstr "Portugiesisch, weiblich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:66
+msgid "Portuguese, male (Supertonic 3)"
+msgstr "Portugiesisch, männlich (Supertonic 3)"
+
 #: includes/class-codeep-voice-settings.php:206
 msgid "Before the post"
 msgstr "Vor dem Beitrag"
@@ -589,8 +621,8 @@ msgstr "Einstellungen"
 
 #. translators: %s: link to the license text
 #: includes/class-codeep-voice-settings.php:337
-msgid "The German voices are Supertonic 3 by Supertone. By using them you agree to their <a href=\"%s\" target=\"_blank\" rel=\"noopener\">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you."
-msgstr "Die deutschen Stimmen stammen aus Supertonic 3 von Supertone. Wenn du sie nutzt, stimmst du der <a href=\"%s\" target=\"_blank\" rel=\"noopener\">OpenRAIL-M-Lizenz</a> zu. Sie untersagt unter anderem medizinische Beratung und die Vortäuschung einer fremden Identität. Außerdem müssen Zuhörer erfahren, dass die Audioversion maschinell erzeugt wurde. Der Player zeigt diesen Hinweis für dich an."
+msgid "The German, Spanish, French, Italian and Portuguese voices are Supertonic 3 by Supertone. By using them you agree to their <a href=\"%s\" target=\"_blank\" rel=\"noopener\">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you."
+msgstr "Die deutschen, spanischen, französischen, italienischen und portugiesischen Stimmen stammen aus Supertonic 3 von Supertone. Wenn du sie nutzt, stimmst du der <a href=\"%s\" target=\"_blank\" rel=\"noopener\">OpenRAIL-M-Lizenz</a> zu. Sie untersagt unter anderem medizinische Beratung und die Vortäuschung einer fremden Identität. Außerdem müssen Zuhörer erfahren, dass die Audioversion maschinell erzeugt wurde. Der Player zeigt diesen Hinweis für dich an."
 
 #: includes/class-codeep-voice-settings.php:374
 msgid "Changing this does not touch posts you already voiced. Voice them again to switch."

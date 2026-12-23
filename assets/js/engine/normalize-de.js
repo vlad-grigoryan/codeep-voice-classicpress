@@ -8,7 +8,7 @@
 // в «Nr. 5» иначе сойдёт за порядковое число; даты раньше времени и денег,
 // деньги и единицы раньше голых чисел.
 
-import { cardinal, decimal, digits, ordinal, year } from "./words-de.js?ver=0.6.4";
+import { cardinal, decimal, digits, ordinal, year } from "./words-de.js?ver=0.7.0";
 
 const L = "\\p{L}";
 const START = `(?<![${L}\\d.,])`;

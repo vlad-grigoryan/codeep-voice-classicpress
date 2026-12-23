@@ -63,6 +63,14 @@ class Codeep_Voice_Settings {
             // голос добавляет к загрузке 0,3 МБ, а новый язык — ничего.
             self::GERMAN       => __('German, female (Supertonic 3)', 'codeep-voice-for-posts'),
             'supertonic-de-M1' => __('German, male (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-es-F1' => __('Spanish, female (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-es-M1' => __('Spanish, male (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-fr-F1' => __('French, female (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-fr-M1' => __('French, male (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-it-F1' => __('Italian, female (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-it-M1' => __('Italian, male (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-pt-F1' => __('Portuguese, female (Supertonic 3)', 'codeep-voice-for-posts'),
+            'supertonic-pt-M1' => __('Portuguese, male (Supertonic 3)', 'codeep-voice-for-posts'),
         ];
 
         /**
@@ -106,11 +114,16 @@ class Codeep_Voice_Settings {
      * веса под OpenRAIL-M, и раздавать свою копию значило бы взять на себя
      * обязанность передавать с ней условия использования как договор.
      * Владелец сайта качает их у авторов сам, а экран говорит ему об условиях.
+     *
+     * Адрес — архив авторов: в 2026 году они закончили разработку и сами
+     * перенесли туда модель. Файлы те же, что были в Supertone/supertonic-3.
+     * Меняете адрес — допишите перенос в MOVED (assets/js/engine/storage.js),
+     * иначе скачанные 380 МБ поедут ещё раз.
      */
-    const SUPERTONIC_PINNED = 'https://huggingface.co/Supertone/supertonic-3/resolve/3cadd1ee6394adea1bd021217a0e650ede09a323/';
+    const SUPERTONIC_PINNED = 'https://huggingface.co/supertone-oss-archive/supertonic-3/resolve/aafc6e32416a594460b32413efc49d7fe4ce6d46/';
 
     /** Условия, под которыми работают голоса Supertonic. */
-    const SUPERTONIC_LICENSE = 'https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE';
+    const SUPERTONIC_LICENSE = 'https://huggingface.co/supertone-oss-archive/supertonic-3/blob/main/LICENSE';
 
     /** Немецкий голос, женский. */
     const GERMAN = 'supertonic-de-F1';
@@ -119,10 +132,18 @@ class Codeep_Voice_Settings {
      * Голос, который выбран сразу на новом сайте на этом языке.
      *
      * Ключ — язык без страны: для чтения вслух de_DE, de_DE_formal, de_AT
-     * и de_CH это один язык.
+     * и de_CH это один язык. По этому же списку engines() собирает голоса
+     * Supertonic: по женскому и мужскому на язык.
+     *
+     * Русского здесь нет намеренно: его пробовали и убрали 25.11.2026 из-за
+     * ударений и чисел.
      */
     const BY_LANGUAGE = [
         'de' => self::GERMAN,
+        'es' => 'supertonic-es-F1',
+        'fr' => 'supertonic-fr-M1',   // женский сбивается на числах от 80 до 99
+        'it' => 'supertonic-it-F1',
+        'pt' => 'supertonic-pt-F1',
     ];
 
     /**
@@ -147,9 +168,12 @@ class Codeep_Voice_Settings {
                 // один и квантизации нет.
                 'bytes'  => 63531379,
             ],
-            self::GERMAN       => self::supertonic('de', 'F1', 292046),
-            'supertonic-de-M1' => self::supertonic('de', 'M1', 291748),
         ];
+        // Модель и стили голоса одни на все языки, отличается только метка языка
+        foreach (array_keys(self::BY_LANGUAGE) as $lang) {
+            $engines["supertonic-$lang-F1"] = self::supertonic($lang, 'F1', 292046);
+            $engines["supertonic-$lang-M1"] = self::supertonic($lang, 'M1', 291748);
+        }
 
         /**
          * Чем считать голос, добавленный фильтром codeep_voice_voices.
@@ -329,7 +353,7 @@ class Codeep_Voice_Settings {
         echo wp_kses(
             sprintf(
                 /* translators: %s: link to the license text */
-                __('The German voices are Supertonic 3 by Supertone. By using them you agree to their <a href="%s" target="_blank" rel="noopener">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you.', 'codeep-voice-for-posts'),
+                __('The German, Spanish, French, Italian and Portuguese voices are Supertonic 3 by Supertone. By using them you agree to their <a href="%s" target="_blank" rel="noopener">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you.', 'codeep-voice-for-posts'),
                 esc_url(self::SUPERTONIC_LICENSE)
             ),
             ['a' => ['href' => [], 'target' => [], 'rel' => []]]
